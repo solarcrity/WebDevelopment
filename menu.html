@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | TeaNest</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Josefin Sans', Arial, sans-serif;
+      background: linear-gradient(120deg, #e0f7fa 0%, #f1faee 100%);
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .navbar {
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(69, 123, 157, 0.06);
+      padding: 0.7rem 2.5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+    .brand {
+      font-family: 'Josefin Sans', Arial, sans-serif;
+      font-size: 2rem;
+      color: #000;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+      .nav-links,
+    .nav-links a {
+      font-family: 'Josefin Sans', Arial, sans-serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .footer {
+      font-family: 'Josefin Sans', Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://cdn-icons-gif.flaticon.com/19013/19013027.gif" alt="TeaNest Logo" height="40px">
+    <span class="brand">Tea Nest</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="promotion.html">Promotion</a></li>
+    <li><a href="about.html">About us</a></li>
+    <li><a href="contactus.html">Contact Us</a></li>
+    <li><a href="login.html">Login</a></li>
+  </ul>
+</nav>
+
+  <section class="hero-home" style="background-image:url('https://fukucha-fukujuen.com/wp/wp-content/themes/fukujuen/lib/img/menu/section01_img08.jpg');height:38vh;">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Here's Our Menu</h1>
+      <p>Fresh, crispy, and healthy starters for every meal.</p>
+    </div>
+  </section>
+
+  <section class="featured-menu">
+    <h2>Desserts</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="https://fukucha-fukujuen.com/wp/wp-content/themes/fukujuen/lib/img/menu/section02_img04.jpg" alt="Matcha Cake">
+        <h3>Uji Matcha Tiramisu</h3>
+        <p class="desc">Pastry Chef’s hand-made desserts</p>
+        <p class="price">35,000 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://fukucha-fukujuen.com/wp/wp-content/themes/fukujuen/lib/img/menu/section02_img05.jpg" alt="Uji Chocolate Macaron">
+        <h3>Uji Chocolate Macaron</h3>
+        <p class="desc">It has two flavors"Matcha/Chocolate".</p>
+        <p class="price">13,000 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://fukucha-fukujuen.com/wp/wp-content/themes/fukujuen/lib/img/menu/section02_img06.jpg" alt="Uji Matcha Fondue">
+        <h3>Uji Matcha Fondue</h3>
+        <p class="desc"> A dessert dish inspired by traditional fondue but using premium Uji matcha.</p>
+        <p class="price">13,900 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://fukucha-fukujuen.com/wp/wp-content/uploads/2020/04/%E3%83%9F%E3%83%8B%E3%83%A3%E3%83%AB%E3%83%87%E3%82%A3%E3%83%BC%E3%82%BA%E3%82%BB%E3%83%83%E3%83%88-768x512.jpg" alt="Dessert Set">
+        <h3>Desserts Set</h3>
+        <p class="desc">Set menu of pastry chefs’ signature desserts with a choice of Ujicha or herbal tea.</p>
+        <p class="price">14,900 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://ujicha.itembox.design/product/011/000000001178/000000001178-40-l.jpg" alt="Herb Ice Cream Bar"> 
+        <h3>Herb Ice Cream Bar</h3>
+        <p class="desc">Herb Tea flavors topping with some fruits.</p>
+        <p class="price">8,000 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://ochatimes.com/en/wp-content/uploads/sites/3/2021/01/kimikura112.jpg" alt="Fusion Set">
+        <h3>Fusion Set</h3>
+        <p class="desc">A Fusion of Tradition and Innovation in Japanese Tea.</p>
+        <p class="price">8,900 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://fukucha-fukujuen.com/wp/wp-content/uploads/2020/03/fukucha_0304_036-1536x1024.jpg" alt="Fusion Set">
+        <h3>Breakfast Set with tea.</h3>
+        <p class="desc">Smoked Yuzu Green Tea & Matcha Ochazuke with Smoked Salmon.</p>
+        <p class="price">30,000 MMK</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="featured-menu">
+    <h2>Breads & Buns</h2>
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <img src="https://www.seasonsandsuppers.ca/wp-content/uploads/2020/03/basic-white-bread-1200.jpg" alt="White Bread">
+        <h3>White Bread</h3>
+        <p class="desc">Also knowed as milk bread.</p>
+        <p class="price">4,000 MMK</p>
+      </div>
+      
+      <div class="menu-card">
+        <img src="https://sarahsvegankitchen.com/wp-content/uploads/2024/05/Vegan-Croissants-1.jpg" alt="Croissant">
+        <h3>Vegan Croissants</h3>
+        <p class="desc">For Vegan.</p>
+        <p class="price">4,800 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://www.kingarthurbaking.com/sites/default/files/recipe_legacy/8-3-large.jpg" alt="Baguette">
+        <h3>Baguette</h3>
+        <p class="desc">A long stick bread.</p>
+        <p class="price">4,000 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://www.momontimeout.com/wp-content/uploads/2023/10/glazed-donut-recipe.jpeg" alt="Donut">
+        <h3>Donut</h3>
+        <p class="desc">Glazed Donut.</p>
+        <p class="price">1pc x2100 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://www.browneyedbaker.com/wp-content/uploads/2024/01/ciabatta-25-1200.jpg" alt="Ciabatta">
+        <h3>Ciabatta</h3>
+        <p class="desc">Italian origin, airy and crusty.</p>
+        <p class="price">9,500 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://cookingfrog.com/wp-content/uploads/2020/02/Homemade-Brioche-French-Bread-Recipe-1.jpg" alt="Brioche">
+        <h3>Brioche</h3>
+        <p class="desc">Luxurious, buttery, slightly sweet French bread.</p>
+        <p class="price">13,200 MMK</p>
+      </div><div class="menu-card">
+        <img src="https://foodandjourneys.net/wp-content/uploads/2021/07/German-Chocolate-Buns-Schokobrotchen.PIC6_.jpg" alt="Milk Buns">
+        <h3>Milk Buns</h3>
+        <p class="desc">With chocolate chips.</p>
+        <p class="price">6,500 MMK</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="featured-menu">
+    <h2>Korean Fried Chicken</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="https://pizzamarumyanmar.com/wp-content/uploads/2025/05/Pane-Chicken.webp" alt="Pane Chicken">
+        <h3>Pane Chicken</h3>
+        <p class="desc">Crispy fried chicken with a creamy sauce.</p>
+        <p class="price">41,900 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://pizzamarumyanmar.com/wp-content/uploads/2025/05/Onion-Fried-Chicken-768x576.webp" alt="Onion Fried Chicken">
+        <h3>Onion Fried Chicken</h3>
+        <p class="desc">Onion Fried Chicken</p>
+        <p class="price">38,500 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://pizzamarumyanmar.com/wp-content/uploads/2025/04/Spicy-Gangjeong.jpg" alt="Spicy Gangjeong Chicken">
+        <h3>Spicy Gangjeong Chicken</h3>
+        <p class="desc">Spicy Korean fried chicken.</p>
+        <p class="price">39,900 MMK</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="featured-menu">
+    <h2>Pasta</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="https://pizzamarumyanmar.com/wp-content/uploads/2025/05/Mala-Pasta.webp" alt="Mala Pasta">
+        <h3>Mala Pasta</h3>
+        <p class="desc">Mala Pasta with shrimp.</p>
+        <p class="price">39,900 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://pizzamarumyanmar.com/wp-content/uploads/2025/04/Shrimp_oil_pasta.jpg" alt="Shrimp Oil Pasta">
+        <h3>Shrimp Oil Pasta</h3>
+        <p class="desc">Pasta tossed in shrimp oil.</p>
+        <p class="price">36,900 MMK</p>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="featured-menu">
+    <h2>Rice & Toppokki</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="https://pizzamarumyanmar.com/wp-content/uploads/2025/05/Carbonara-Toppokki.webp" alt="Toppokki">
+        <h3>Carbonara Toppokki</h3>
+        <p class="price">12,900 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://pizzamarumyanmar.com/wp-content/uploads/2025/05/Spicy-Seafood-Toppokki.webp" alt="Toppokki">
+        <h3>Spicy Seafood Toppokki</h3>
+        <p class="price">15,900 MMK</p>
+      </div>
+    </div>
+  </section>
+
+    <section class="featured-menu">
+    <h2>Beverages</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="https://pizzamarumyanmar.com/wp-content/uploads/2025/05/Hot-Matcha-Latte.webp" alt="Matcha Latte">
+        <h3>Matcha Latte</h3>
+        <p class="price"> 6,000 MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://130369320.cdn6.editmysite.com/uploads/1/3/0/3/130369320/7LHDGNG6QYUZZ2DTIOEMEGBI.jpeg" alt="Yuzu Honey Tea">
+        <h3>TeaNest's Signature|Yuzu Honey Tea</h3>
+        <p class="price">8,000MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://www.orchidsandsweettea.com/wp-content/uploads/2022/06/Dirty-Chai-Iced-Latte-4.jpg" alt="Chai Latte">
+        <h3>Chai Latte</h3>
+        <p class="price">9,000MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://www.honestfoodtalks.com/wp-content/uploads/2021/02/Brown-sugar-milk-tea-recipe-boba.jpg" alt="Brown-sugar-milk-tea-recipe-boba">
+        <h3>Brown Sugar Milk Tea</h3>
+        <p class="price">8,000MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://theteacupoflife.com/wp-content/uploads/2025/03/Maple-Hojicha-Latte_5-500x500.jpg" alt="Maple Hojicha Latte">
+        <h3>Maple Hojicha Latte</h3>
+        <p class="price">9,000MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://media.istockphoto.com/id/1277362456/photo/a-glass-of-ice-black-tea-in-cafe.jpg?s=612x612&w=0&k=20&c=KDGgY1sh2aO-SB7yj-n5SsovLLMyO0AYwDPeqsU-Vho=" alt="Ice Lemon Tea">
+        <h3>Ice Lemon Tea</h3>
+        <p class="price">8,000MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://japanesetaste.com/cdn/shop/articles/the-ultimate-guide-to-sencha-green-tea-japanese-taste.jpg?v=1737980859&width=5760" alt="Sencha Green Tea">
+        <h3>Sencha Green Tea|Hot</h3>
+        <p class="price">6,000MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://matcha.com/cdn/shop/articles/matchaonomu_-_cold_brew_1.jpg?v=1687256045" alt="Cold Brew Matcha">
+        <h3>Cold Brew Matcha</h3>
+        <p class="price">8,000MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://teafloor.com/blog/wp-content/uploads/2022/04/Jasmine-Buds-Flower-Iced-Tea-Recipe-500x500.jpeg" alt="Cold Jasime Tea">
+        <h3>Ice Jasime Tea</h3>
+        <p class="price">8,000MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://www.foodrepublic.com/img/gallery/enliven-your-stone-fruit-cocktails-with-oolong-tea/l-intro-1695391943.jpg" alt="Peach Oolong Tea">
+        <h3>Peach Oolong Tea</h3>
+        <p class="price">7,000MMK</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://sakiproducts.com/cdn/shop/articles/20230310181037-thai-tea-recipe_1920x1080.webp?v=1678471844" alt="Thai Tea">
+        <h3>Thai Milk Tea</h3>
+        <p class="price">6,000MMK</p>
+      </div>
+       <div class="menu-card">
+        <img src="https://bestcleaneating.com/wp-content/uploads/2024/09/Rose-Tea-28.jpg" alt="Rose Tea">
+        <h3>Rose Bud Tea</h3>
+        <p class="price">6,000MMK</p>
+      </div>
+       <div class="menu-card">
+        <img src="https://www.allrecipes.com/thmb/Sa28vOndF4TF5yiT_bqx6AZHCE4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/11744850CucumberMintGreenIcedTeaPatBernitt4x3-425178b2d38c4e35b503e69f04a9fa3a.jpg" alt="Cucumber Mint Green Tea">
+        <h3>Cucumber Mint Green Tea</h3>
+        <p class="price">6,000MMK</p>
+      </div>
+       <div class="menu-card">
+        <img src="https://clairebearbites.com/wp-content/uploads/2024/11/Sparkling-butterfly-pea-flower-lemonade-MAIN-PIC-.jpg" alt="Sparkling Butterfly Pea Flower Lemonade">
+        <h3>Butterfly Pea Flower Lemonade</h3>
+        <p class="price">7,000MMK</p>
+      </div>
+    </div>
+  </section>
+
+  
+   <footer class="footer">
+    <p>📍 Shop 1111, Yangon Central | ☎️ 09-778194586 | ⏰ 7:00 AM to 8:30 PM</p>
+    <p>&copy; 2025 Tea Nest. All rights reserved.</p>
+    <div>
+        <a href="#" class="footer-link">Privacy Policy</a> |
+        <a href="#" class="footer-link">Terms of Service</a>
+      </div>
+  </footer>
+</body>
+</html>
